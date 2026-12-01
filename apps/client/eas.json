@@ -60,6 +60,12 @@
         "EXPO_PUBLIC_LIFESPINNER_ADS_MODE": "live"
       }
     },
+    "ios-store-live": {
+      "extends": "testflight",
+      "env": {
+        "EXPO_PUBLIC_LIFESPINNER_ADS_MODE": "live"
+      }
+    },
     "ads-live-apk": {
       "extends": "ads-live",
       "distribution": "internal",

@@ -60,6 +60,13 @@
         "EXPO_PUBLIC_LIFESPINNER_ADS_MODE": "live"
       }
     },
+    "ads-live-apk": {
+      "extends": "ads-live",
+      "distribution": "internal",
+      "android": {
+        "buildType": "apk"
+      }
+    },
     "play-ads-test": {
       "extends": "ads-test-store"
     },

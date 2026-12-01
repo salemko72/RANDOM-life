@@ -1,0 +1,88 @@
+{
+  "date": "2026-12-01",
+  "source": "22dd484dd30049802afb63cf9f19b35b06f5fb8f",
+  "artifacts": [
+    {
+      "kind": "aab",
+      "file": "LifeSpinner-1.1.1-12-live.aab",
+      "bytes": 67141415,
+      "sha256": "0af2cbb7172c8f43f4a33c8f2c9eee0150e7ab2763eb85794c484a083019e125",
+      "buildId": "23d7d1e6-7ac8-430f-86cc-8e0e44b1bc92",
+      "buildUrl": "https://expo.dev/accounts/salemko/projects/random/builds/23d7d1e6-7ac8-430f-86cc-8e0e44b1bc92",
+      "status": "FINISHED",
+      "source": "22dd484dd30049802afb63cf9f19b35b06f5fb8f",
+      "remoteGitCommitHash": null,
+      "profile": "ads-live",
+      "version": "1.1.1",
+      "versionCode": 12,
+      "signatureSha256": "67768f6f56b3d542ab700b91e3e2dce6f0682c4798fa908927d53593cde6ed6e",
+      "signatureVerified": true,
+      "manifestVerified": true,
+      "nativeLibraries": 32,
+      "nativeLibrary64Bit16KbAlignment": true,
+      "embeddedHtml": {
+        "bytes": 17839785,
+        "sha256": "798aa29aed5750c781e501c3e0f517d7b2977b4ed35089cbae2d7295bab8433d",
+        "identicalToTestedSource": true
+      },
+      "hermes": {
+        "bytes": 2235304,
+        "sha256": "a8f8fe2f402da847be8299bd163d0acaf14385b57e796ba99f775613796459e6"
+      },
+      "sdk": {
+        "GMA": "25.5.0",
+        "UMP": "4.0.0"
+      },
+      "physicalQA": false,
+      "uploadedToGooglePlay": false
+    },
+    {
+      "kind": "apk",
+      "file": "LifeSpinner-1.1.1-12-live.apk",
+      "bytes": 92541372,
+      "sha256": "370a925900439ca5c9ff6d2a89e9e3b31f25b8fffea615e4a93051107efabd31",
+      "buildId": "bf71b5c1-30f5-4863-b98f-3f02e45e8c2a",
+      "buildUrl": "https://expo.dev/accounts/salemko/projects/random/builds/bf71b5c1-30f5-4863-b98f-3f02e45e8c2a",
+      "status": "FINISHED",
+      "source": "22dd484dd30049802afb63cf9f19b35b06f5fb8f",
+      "remoteGitCommitHash": "22dd484dd30049802afb63cf9f19b35b06f5fb8f",
+      "profile": "ads-live-apk",
+      "version": "1.1.1",
+      "versionCode": 12,
+      "signatureSha256": "67768f6f56b3d542ab700b91e3e2dce6f0682c4798fa908927d53593cde6ed6e",
+      "signatureVerified": true,
+      "manifestVerified": true,
+      "nativeLibraries": 32,
+      "nativeLibrary64Bit16KbAlignment": true,
+      "embeddedHtml": {
+        "bytes": 17839785,
+        "sha256": "798aa29aed5750c781e501c3e0f517d7b2977b4ed35089cbae2d7295bab8433d",
+        "identicalToTestedSource": true
+      },
+      "hermes": {
+        "bytes": 2235304,
+        "sha256": "a8f8fe2f402da847be8299bd163d0acaf14385b57e796ba99f775613796459e6"
+      },
+      "sdk": {
+        "GMA": "25.5.0",
+        "UMP": "4.0.0"
+      },
+      "physicalQA": false,
+      "uploadedToGooglePlay": false
+    }
+  ],
+  "identicalNativeJS": true,
+  "tests": 435,
+  "testFiles": 67,
+  "typecheck": "PASS",
+  "browser": "PASS",
+  "physicalQA": false,
+  "playUploaded": false,
+  "easUsage": {
+    "plan": "Free",
+    "totalUsed": 2,
+    "androidUsed": 2,
+    "overage": 0,
+    "estimatedCostCents": 0
+  }
+}

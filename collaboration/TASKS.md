@@ -1,3 +1,10 @@
+## IOS-DISTRIBUTION-012 — 1.12.2026.
+
+- Vlasnik Salem. Grana `codex/salem-ios-public12`, osnova `2b51fb77c3c3504aa818a747326b0bae9191e6d3`.
+- Korisnik želi javno iOS izdanje s pravim oglasima. Pripremiti iOS 1.1.1 (12) iz zadnjeg zajedničkog sourcea i prenijeti ga u odgovarajući App Store Connect zapis. Scope: iOS broj builda, EAS profil i predaja za Distribution.
+- Provjera: slobodan EAS broj, besplatna kvota, postojeći potpis, stvarni live mode, iOS SDK 27.2 i uspješna arhiva. Apple pregled i javna objava su zasebna stanja. Odgovori o privatnosti i spremnost za pregled trebaju potvrđenu evidenciju.
+- GitHub API za popis PR-ova vratio je 403.
+
 ## HANDOFF-DEC01 — pripremljeno i testirano 1.12.2026.
 
 - Zajednički source `edbdc71fa28164efd3474690efceaa2e540153e0`. [Predaja Ahmedu](../docs/AHMED_HANDOFF_2026-12-01.md).

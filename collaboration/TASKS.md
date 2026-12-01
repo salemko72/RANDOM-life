@@ -1,3 +1,9 @@
+## HANDOFF-DEC01 — 1.12.2026.
+
+- Vlasnik Salem, grana `codex/salem-dec01-ahmed-handoff`, osnova Ahmedov `e1a74a0bdf5b7a576752a938fc9bad45e78a8736`.
+- Datoteke: onboarding i dokumenti predaje. Ukloniti dekorativne knjige i s početnog unosa imena. Evidentirati zajednički source, postojeće buildove i jasne korake za Ahmeda. Provjeriti početni ekran i nastavak kroz personalizaciju.
+- Ahmedova objavljena grana i predaja su pročitane. GitHub API za popis PR-ova vratio je 403.
+
 ## ANDROID12-IOS11 — claimed 01.12.2026.
 
 - **Final: done for build-only.** APK/AAB FINISHED, downloaded and verified. [Draft PR7](https://github.com/salemko72/RANDOM-life/pull/7), [final release evidence](../docs/ANDROID12_RELEASE.md). Existing signer, manifest/bundletool/APKv2/16KB checks PASS; HTML identical to tested source and both native bundles identical. Free2/30total,2/15Android,overage0. Physical QA pending; no Google Play upload/publication. Earlier queued entry below is historical.

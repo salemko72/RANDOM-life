@@ -141,3 +141,11 @@ Web: deployment ID, source SHA, hashes, catalog verzija, provjere:
 Privatni backup/rollback referenca (bez tajni i privatnih javnih linkova):
 Neizvršene provjere / blokade / odluka go-no-go:
 ```
+
+## Android 1.1.1/code12 — 01.12.2026. FINISHED
+
+Latest Salem iOS11 shared application retained on codex/ahmed-android12-ios11. Clean build source22dd484dd30049802afb63cf9f19b35b06f5fb8f; only added Android live APK packaging profile. No shared application code divergence from iOS11.
+
+APK bf71b5c1-30f5-4863-b98f-3f02e45e8c2a and AAB23d7d1e6-7ac8-430f-86cc-8e0e44b1bc92 completed, downloaded and verified. Existing signer, bundletool/manifests/APKv2/16KB alignment PASS. Both embedded HTML match tested source, both native Hermes bundles identical. AAB remote Git SHA null due to no-VCS upload; local source identity and payload equality recorded honestly. Full artifacts, checksums, source/QA/limitations in [Android12 release](ANDROID12_RELEASE.md) and [draft PR7](https://github.com/salemko72/RANDOM-life/pull/7).
+
+Fresh435tests/TypeScript/preview/Android export and six-locale online/cache/reserve, units, menu/profile, renderer lifecycle, Spin ads and detail fade browser checks PASS. December Free2/30total,2/15Android,overage0. Build-only: no Play upload/submission/publication, iOS build, merge, backend/web/database deploy. Physical Android QA pending (no device attached).

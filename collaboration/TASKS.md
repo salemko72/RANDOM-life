@@ -1,5 +1,7 @@
 ## ANDROID12-IOS11 — claimed 01.12.2026.
 
+- **Final: done for build-only.** APK/AAB FINISHED, downloaded and verified. [Draft PR7](https://github.com/salemko72/RANDOM-life/pull/7), [final release evidence](../docs/ANDROID12_RELEASE.md). Existing signer, manifest/bundletool/APKv2/16KB checks PASS; HTML identical to tested source and both native bundles identical. Free2/30total,2/15Android,overage0. Physical QA pending; no Google Play upload/publication. Earlier queued entry below is historical.
+
 - **Active builds, do not duplicate:** AAB `23d7d1e6-7ac8-430f-86cc-8e0e44b1bc92`, APK `bf71b5c1-30f5-4863-b98f-3f02e45e8c2a`, source `22dd484dd30049802afb63cf9f19b35b06f5fb8f`, 1.1.1/code12. Tests435/typecheck/preview/AndroidHermes and browser six-language/units/profile/lifecycle/ads PASS. See [current release evidence](../docs/ANDROID12_RELEASE.md). Both initially queued; final results pending.
 
 - Owner: ahmed-android; branch `codex/ahmed-android12-ios11`; base `d1a9919` (latest Salem iOS11 handoff, application `f9a676af09f634b5aaeb818c9e1b0f8db49c0092`). User requests latest iOS changes on Android plus APK and Google Play AAB.

@@ -1,3 +1,5 @@
+> **1.12.2026. iOS Distribution.** Salem odabrao 1.1.1 (11) i ima video tog builda. [Review Notes](../docs/IOS_APP_REVIEW_1.1.1.md) spremne kao nacrt. Kandidat 12 s live oglasima završen u EAS-u. [Zapis](sessions/2026-12-01-salem-ios-distribution-01.md).
+
 > **1.12.2026. Predaja Ahmedu.** Zajednički source `edbdc71fa28164efd3474690efceaa2e540153e0` uključuje završeni Android rad i uklanjanje slike knjiga s početnog unosa imena. TypeScript, preview i provjera onboardinga prolaze. Postojeći buildovi i naredni koraci su u [predaji Ahmedu](../docs/AHMED_HANDOFF_2026-12-01.md).
 
 > **01.12.2026. Android1.1.1/code12 FINISHED:** APK/AAB downloaded and verified from latest Salem iOS11 shared source, pin `22dd484dd30049802afb63cf9f19b35b06f5fb8f`. 435tests/TS/preview/AndroidHermes/browser regressions PASS; existing signer, manifests/bundletool/APKv2/16KB checks PASS; identical embedded HTML/native code in both artifacts. Free2/30total,2/15Android,overage0. [Final artifacts and hashes](../docs/ANDROID12_RELEASE.md), [draft PR7](https://github.com/salemko72/RANDOM-life/pull/7). Physical QA pending; no Play upload/publication.

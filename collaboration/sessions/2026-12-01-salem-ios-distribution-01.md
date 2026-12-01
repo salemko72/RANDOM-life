@@ -1,0 +1,7 @@
+# Distribution priprema — 1.12.2026.
+
+LifeSpinner App Store Connect zapis je 6830084481. Na korisnikovoj slici ranija prijava je 0.23.0 (2), Rejected pod 2.1. Apple traži video s fizičkog uređaja, svrhu i publiku, upute za pristup, vanjske servise, regionalne razlike te dokumentaciju o reguliranim funkcijama i materijalu trećih strana gdje je relevantna. Salem ima snimku s builda 11 i odabrao je 1.1.1 (11) za nastavak. Build 11 koristi testne oglase. [Pripremljeni tekst i sljedeći koraci](../../docs/IOS_APP_REVIEW_1.1.1.md)
+
+Prije tog odabira pripremljen je 1.1.1 (12) s pravim oglasima. Source `d9bd6cd929010af15d49778315d0c05bdd226a20` na `codex/salem-ios-public12` uključuje uklanjanje slike s početnog ekrana. EAS je potvrdio store/live profil i završenu arhivu uz postojeći potpis i besplatnu kvotu. TypeScript, preview i 46 ciljanih testova prolaze. Xcode log pokazuje iOS SDK 27.2 i ARCHIVE SUCCEEDED. SHA-256 loga je `518da65e755ca10a9ac3aa731f875744f394fa024c3954ecba0d2045b337c6d4`. Build 12 ostaje u EAS-u kao kandidat. [EAS 12](https://expo.dev/accounts/salemko/projects/random/builds/eee9b657-cd93-4b81-931a-f35dc785dd79)
+
+Za build 11 dovršen je raniji prijenos u Appleov zapis. Korisnik redom uređuje Distribution u svom pregledniku. Prijava za pregled i javna distribucija još su otvoreni. Nedostaje reviewer-accessible link na video i potvrda dokumentacije iz šestog pitanja. GitHub GraphQL vratio je 403 za draft PR. [Compare](https://github.com/salemko72/RANDOM-life/compare/codex/salem-dec01-ahmed-handoff...codex/salem-ios-public12?expand=1)

@@ -1,3 +1,5 @@
+> **01.12.2026. Android1.1.1/code12:** latest Salem iOS11 shared source retained; APK/AAB jobs queued from clean `22dd484dd30049802afb63cf9f19b35b06f5fb8f`. 435tests/TS/preview/AndroidHermes/browser regressions PASS. [Build IDs and current evidence](../docs/ANDROID12_RELEASE.md). Do not duplicate. No Play upload/publication.
+
 > **25.11.2026. iOS 1.1.1 (11).** Arhiva uspješno završena. Prijenos Appleu dovršen u 21:23 CET. Dostupnost testerima još nije potvrđena. [Dokazi i linkovi](sessions/2026-11-25-salem-ios11-01.md).
 
 > **25.11.2026. Dodatna bibliografska provjera.** Javne kopije kataloga potvrdile su pet brazilskih naslova i ispravku **Vovó Vigarista**. Evidencija s ISBN-ovima i preostalim provjerama dostupna je u [zapisu](sessions/2026-11-25-salem-book-editions-02.md).

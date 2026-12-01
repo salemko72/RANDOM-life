@@ -1,3 +1,10 @@
+## ANDROID12-IOS11 — claimed 01.12.2026.
+
+- Owner: ahmed-android; branch `codex/ahmed-android12-ios11`; base `d1a9919` (latest Salem iOS11 handoff, application `f9a676af09f634b5aaeb818c9e1b0f8db49c0092`). User requests latest iOS changes on Android plus APK and Google Play AAB.
+- Scope: Android release configuration/profiles if necessary, shared code only for demonstrated Android compatibility issues, own release/session evidence. Preserve latest shared six-language/units/menu/book-title/audio/ads behavior and existing upload signer. No edits on Salem branches.
+- Acceptance: fresh inventory/quota/signing preflight, verified free versionCode, tests/typecheck/preview/Android export and relevant browser/lifecycle checks; clean pinned source; successful APK and AAB, local artifacts with hashes and manifest/signature checks; pushed source and PR handoff.
+- Authorization covers build-only APK/AAB using existing free EAS project; no store upload/publication, merge, backend deploy or paid resources. Current Android code12 is a candidate until inventory checks. Fetched all remote branches and GitHub open PRs 1–6; latest published Salem claims completed/source-only, no competing Android12 build found in those claims.
+
 ## IOS-BUILD-011 — arhiva završena 25.11.2026.
 
 - Source `f9a676af09f634b5aaeb818c9e1b0f8db49c0092`. iOS 1.1.1 (11) arhiva završena. Prijenos Appleu dovršen u 21:23 CET. [Zapis](sessions/2026-11-25-salem-ios11-01.md).

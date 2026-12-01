@@ -1,3 +1,7 @@
+## PRIVACY-SPIN-COPY — 1.12.2026.
+
+- Salem, `codex/salem-privacy-spin-copy`. Korisnik je odobrio objavu korekcije opisa oglasa na postojećoj LifeSpinner politici. Scope: `apps/client/public/legal/privacy.html`, dvije postojeće javne putanje politike i evidencija. Sačuvati trenutni Pages manifest, downloads, worker/rute i bindinge. Provjeriti preview i production HTTP i manifest, uz rollback referencu.
+
 ## IOS-DISTRIBUTION-012 — 1.12.2026.
 
 - Vlasnik Salem. Grana `codex/salem-ios-public12`, osnova `2b51fb77c3c3504aa818a747326b0bae9191e6d3`.

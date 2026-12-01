@@ -1,3 +1,5 @@
+> **1.12.2026. Predaja Ahmedu.** Zajednički source `edbdc71fa28164efd3474690efceaa2e540153e0` uključuje završeni Android rad i uklanjanje slike knjiga s početnog unosa imena. TypeScript, preview i provjera onboardinga prolaze. Postojeći buildovi i naredni koraci su u [predaji Ahmedu](AHMED_HANDOFF_2026-12-01.md).
+
 > **25.11.2026.1.1.1(10) TestFlight upload completed:** EASsubmissiona751bc73-c295-4309-8634-b2d53904264e FINISHED/errornull, exact buildc4ef113d-35cd-4915-abaa-98e3907d4e73 and LifeSpinner6830084481 verified. Apple processing/tester group availability not yet independently confirmed. [Result and tester instructions](IOS_BUILD10_HANDOFF.md). No new build/publicrelease; supersedes prior no-upload/queue notes.
 
 > **25.11.2026. new1.1.1(10):** organized popups included, frozen source09eb6116050a69b12f07f253fc289a1ca86e2ae4. EASc4ef113d-35cd-4915-abaa-98e3907d4e73 FINISHED/errornull, no Apple submission. [Current handoff](IOS_BUILD10_HANDOFF.md).

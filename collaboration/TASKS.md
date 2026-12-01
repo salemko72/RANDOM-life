@@ -1,4 +1,6 @@
-## HANDOFF-DEC01 — 1.12.2026.
+## HANDOFF-DEC01 — pripremljeno i testirano 1.12.2026.
+
+- Zajednički source `edbdc71fa28164efd3474690efceaa2e540153e0`. [Predaja Ahmedu](../docs/AHMED_HANDOFF_2026-12-01.md).
 
 - Vlasnik Salem, grana `codex/salem-dec01-ahmed-handoff`, osnova Ahmedov `e1a74a0bdf5b7a576752a938fc9bad45e78a8736`.
 - Datoteke: onboarding i dokumenti predaje. Ukloniti dekorativne knjige i s početnog unosa imena. Evidentirati zajednički source, postojeće buildove i jasne korake za Ahmeda. Provjeriti početni ekran i nastavak kroz personalizaciju.

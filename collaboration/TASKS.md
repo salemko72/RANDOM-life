@@ -3,7 +3,7 @@
 - Vlasnik Salem. Grana `codex/salem-ios-public12`, osnova `2b51fb77c3c3504aa818a747326b0bae9191e6d3`.
 - Korisnik želi javno iOS izdanje s pravim oglasima. Pripremiti iOS 1.1.1 (12) iz zadnjeg zajedničkog sourcea i prenijeti ga u odgovarajući App Store Connect zapis. Scope: iOS broj builda, EAS profil i predaja za Distribution.
 - Provjera: slobodan EAS broj, besplatna kvota, postojeći potpis, stvarni live mode, iOS SDK 27.2 i uspješna arhiva. Apple pregled i javna objava su zasebna stanja. Odgovori o privatnosti i spremnost za pregled trebaju potvrđenu evidenciju.
-- Rezultat: iOS 12 arhiva završena u EAS-u. Salem je potom odabrao build 11 sa snimkom za pregled pa se priprema Distribution prijave nastavlja s buildom 11. [Zapis](sessions/2026-12-01-salem-ios-distribution-01.md).
+- Rezultat: iOS 12 arhiva završena u EAS-u. Salem je konačno odabrao build 12 s live oglasnim jedinicama. EAS prijenos Appleu pokrenut, postojeća snimka prikazuje build 11. [Zapis](sessions/2026-12-01-salem-ios-distribution-01.md).
 - GitHub API za popis PR-ova vratio je 403.
 
 ## HANDOFF-DEC01 — pripremljeno i testirano 1.12.2026.
